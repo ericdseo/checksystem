@@ -1,0 +1,39 @@
+- main [ref=e2]:
+  - generic [ref=e3]:
+    - heading "Todo" [level=1] [ref=e4]
+    - generic [ref=e5]:
+      - generic [ref=e6]: "5"
+      - generic [ref=e7]: 🔥
+  - generic [ref=e8]:
+    - button "⚡ 1" [ref=e9] [cursor=pointer]:
+      - text: ⚡
+      - generic [ref=e10]: "1"
+    - button "🥷 1" [ref=e11] [cursor=pointer]:
+      - text: 🥷
+      - generic [ref=e12]: "1"
+    - button "🔥 1" [ref=e13] [cursor=pointer]:
+      - text: 🔥
+      - generic [ref=e14]: "1"
+    - button "🦉 1" [ref=e15] [cursor=pointer]:
+      - text: 🦉
+      - generic [ref=e16]: "1"
+    - button "🐉 1" [ref=e17] [cursor=pointer]:
+      - text: 🐉
+      - generic [ref=e18]: "1"
+    - button "❄️" [ref=e19] [cursor=pointer]
+    - button "🤖" [ref=e20] [cursor=pointer]
+    - button "🦇" [ref=e21] [cursor=pointer]
+    - button "🧙" [ref=e22] [cursor=pointer]
+    - button "🛡️" [ref=e23] [cursor=pointer]
+    - button "🦸 1" [ref=e24] [cursor=pointer]:
+      - text: 🦸
+      - generic [ref=e25]: "1"
+  - button "⚔️ Battle Arena" [ref=e26] [cursor=pointer]
+  - generic [ref=e27]:
+    - textbox "What needs to be done?" [ref=e28]
+    - button "Add" [ref=e29] [cursor=pointer]
+  - list [ref=e30]:
+    - listitem [ref=e31]: Nothing yet — add your first todo above.
+  - generic [ref=e32]:
+    - generic [ref=e33]: 0 items left
+    - button "Clear completed" [ref=e34] [cursor=pointer]

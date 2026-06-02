@@ -1,0 +1,53 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e3]:
+      - heading "Todo" [level=1] [ref=e4]
+      - generic [ref=e5]:
+        - generic [ref=e6]: "269"
+        - generic [ref=e7]: 🔥
+    - generic [ref=e8]:
+      - button "⚡ 1" [ref=e9] [cursor=pointer]:
+        - text: ⚡
+        - generic [ref=e10]: "1"
+      - button "🥷 1" [ref=e11] [cursor=pointer]:
+        - text: 🥷
+        - generic [ref=e12]: "1"
+      - button "🔥 1" [ref=e13] [cursor=pointer]:
+        - text: 🔥
+        - generic [ref=e14]: "1"
+      - button "🦉 1" [ref=e15] [cursor=pointer]:
+        - text: 🦉
+        - generic [ref=e16]: "1"
+      - button "🐉 1" [ref=e17] [cursor=pointer]:
+        - text: 🐉
+        - generic [ref=e18]: "1"
+    - button "⚔️ Battle Arena" [ref=e19] [cursor=pointer]
+    - generic [ref=e20]:
+      - textbox "What needs to be done?" [ref=e21]
+      - button "Add" [ref=e22] [cursor=pointer]
+    - list [ref=e23]:
+      - listitem [ref=e24]: Nothing yet — add your first todo above.
+    - generic [ref=e25]:
+      - generic [ref=e26]: 0 items left
+      - button "Clear completed" [ref=e27] [cursor=pointer]
+  - generic [ref=e29]:
+    - button "Close" [ref=e30] [cursor=pointer]: ×
+    - generic [ref=e31]:
+      - heading "Battle!" [level=2] [ref=e64]
+      - generic [ref=e65]:
+        - generic [ref=e66]:
+          - generic [ref=e67]: ⚡
+          - generic [ref=e68]: Sparky
+          - generic [ref=e71]: 21 / 32
+        - generic [ref=e72]: VS
+        - generic [ref=e73]:
+          - generic [ref=e74]: 👻
+          - generic [ref=e75]: Pale Spectre
+          - generic [ref=e78]: 11 / 30
+      - generic [ref=e79]:
+        - paragraph [ref=e80]: A wild Pale Spectre appears!
+        - paragraph [ref=e81]: Bolt! Hit for 19.
+        - paragraph [ref=e82]: Pale Spectre hits back for 11.
+      - generic [ref=e83]:
+        - button "Attack (7)" [ref=e84] [cursor=pointer]
+        - button "Bolt ✨" [ref=e85] [cursor=pointer]

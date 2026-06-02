@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Todo Check</title>
+  <link rel="stylesheet" href="styles.css?v=11" />
+</head>
+<body>
+  <main class="app">
+    <div class="header">
+      <h1>Todo</h1>
+      <div id="streak" class="streak" hidden>
+        <span id="streak-count">0</span>
+        <span class="fire">🔥</span>
+      </div>
+    </div>
+
+    <div id="characters" class="characters" hidden></div>
+    <div id="character-detail" class="character-detail" hidden></div>
+    <button id="fight-btn" class="fight-btn" type="button" hidden>
+      ⚔️ Battle Arena
+    </button>
+
+    <form id="todo-form" class="todo-form">
+      <input
+        id="todo-input"
+        type="text"
+        placeholder="What needs to be done?"
+        autocomplete="off"
+        required
+      />
+      <button type="submit">Add</button>
+    </form>
+
+    <div id="progress" class="progress" hidden>
+      <div id="progress-fill" class="progress-fill"></div>
+      <span id="progress-label" class="progress-label">0 / 0</span>
+    </div>
+
+    <ul id="todo-list" class="todo-list"></ul>
+
+    <footer class="todo-footer">
+      <span id="count">0 items</span>
+      <button id="clear-completed" type="button">Clear completed</button>
+    </footer>
+  </main>
+
+  <div id="toast" class="toast" hidden></div>
+
+  <div id="battle-overlay" class="battle-overlay" hidden>
+    <div class="battle-scene">
+      <button id="battle-close" class="battle-close" type="button" aria-label="Close">×</button>
+      <div id="battle-content"></div>
+    </div>
+  </div>
+
+  <script src="app.js?v=11"></script>
+</body>
+</html>
